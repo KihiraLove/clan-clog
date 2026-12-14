@@ -15,10 +15,10 @@
     "@clog/bot": "*",
     "@clog/database": "*",
     "@clog/domain": "*",
-    "@fastify/multipart": "^10.1.8",
+    "@fastify/multipart": "^10.1.9",
     "fastify": "^5.12.8",
     "pg": "^8.16.3",
-    "sharp": "^0.35.5"
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
     "@types/pg": "^8.15.5"
